@@ -1,1 +1,21 @@
 Welcome to the liebling wiki!
+
+## Help articles
+
+* [How to enable subscribers](https://github.com/eddiesigner/liebling/wiki/How-to-enable-subscribers)
+
+* [How to enable search](https://github.com/eddiesigner/liebling/wiki/How-to-enable-search)
+
+* [Add comments to your blog](https://github.com/eddiesigner/liebling/wiki/Add-comments-to-your-blog)
+
+* [How to enable the Authors page](https://github.com/eddiesigner/liebling/wiki/How-to-enable-the-Authors-page)
+
+* [Add syntax highlighting with Prism](https://github.com/eddiesigner/liebling/wiki/Add-syntax-highlighting-with-Prism)
+
+* [How to disable the fade animation](https://github.com/eddiesigner/liebling/wiki/How-to-disable-the-fade-animation)
+
+* [Theme development with Docker](https://github.com/eddiesigner/liebling/wiki/Theme-development-with-Docker)
+
+* [Pull Request Guidelines](https://github.com/eddiesigner/liebling/wiki/Pull-Request-Guidelines)
+
+* [Github Action Deployment](https://github.com/eddiesigner/liebling/wiki/Github-Action-Deployment)
